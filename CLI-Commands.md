@@ -1,16 +1,13 @@
 # ATK CLI Commands
 
-## Install a package
+## Install a package/environment
 `atk install <package-name>`
 
 ## Create an ATK package
-`atk new-package`
-
-## Install an environment
-`atk install <environment-name>`
+`atk new package`
 
 ## Create an ATK environment 
-`atk init`
+`atk new environment`
 
 ### Add dependencies to a project/environment
 `atk add <package-name>`
