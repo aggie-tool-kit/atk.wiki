@@ -7,7 +7,7 @@ Welcome to the **ATK** wiki!
 - [Using the ATK CLI](https://github.com/aggie-tool-kit/atk/wiki/CLI-Commands)
 
 ## Architecture
-
+- Our [info.yaml](https://github.com/aggie-tool-kit/atk/wiki/Info.yaml) file
 
 
 
