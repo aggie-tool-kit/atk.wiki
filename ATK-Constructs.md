@@ -11,3 +11,5 @@ Packages can be thought of as installers and dependencies. For example, `python`
 ### Environments
 
 Environments are project structures and configurations. Environments include an `info.yaml` that state what dependencies are needed for the project. Environments can be used to easily setup and configure a machine.
+
+Environments and projects might be used interdependently.
