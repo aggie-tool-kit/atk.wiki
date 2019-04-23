@@ -4,6 +4,7 @@ Welcome to the **ATK** wiki!
 
 ## Getting Started
 - [Installation](https://github.com/aggie-tool-kit/atk/wiki/Installation)
+- [Using the ATK CLI](https://github.com/aggie-tool-kit/atk/wiki/CLI-Commands)
 
 ## Architecture
 
