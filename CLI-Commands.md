@@ -13,6 +13,10 @@
 `atk add <package-name>`
 
 ## Run an ATK project
+### Install all the dependencies for the environment/project
+`atk install`
+
+### Starting the project
 `atk start`
 
 ## Run an ATK project script
